@@ -8,11 +8,11 @@ setup(
     author_email='wronglink@gmail.com',
     url='https://github.com/wronglink/pytest-pudb',
     long_description=open('README.rst').read() + '\n\n' + open('HISTORY.rst').read(),
-    version='0.7.0',
+    version='0.8.0',
     py_modules=['pytest_pudb'],
     entry_points={'pytest11': ['pudb = pytest_pudb']},
     install_requires=[
-        'pytest>=2.0',
+        'pytest>=7.0',
         'pudb',
     ],
     extras_require={
